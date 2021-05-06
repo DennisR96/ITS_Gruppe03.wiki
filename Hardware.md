@@ -2,6 +2,6 @@
 
 ![Teensy Pins](https://www.pjrc.com/teensy/card11a_rev3_web.png) 
 
-** Display
+** Display **
 
 
