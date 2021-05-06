@@ -20,5 +20,5 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 | T_DO | 12 (DIN)      |    N/A|  |
 | T_IRQ | 2      |    N/A|  |
 
-** Audio S
+**Audio Shield**
 23, 21, 20, 
