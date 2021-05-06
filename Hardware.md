@@ -22,10 +22,12 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 
 **Audio Shield**
 https://www.pjrc.com/store/teensy3_audio.html
+| Pin | # | Funktion |
+|-----|---|----------|
 | MCLK | 23 | Audio Master Clock, 11.29 MHz |
 | BCLK | 21 | Audio Bit Clock, 1.41 or 2.82 MHz |
 | LRCLK | 20 | Audio Left/Right Clock, 44.1 kHz |
 | DIN | 7 | Audio Data from Teensy to Audio Shield |
 | DOUT | 8 | Audio Data from Audio Shield to Teensy |
 | SCL | 19 | Control Clock (I2C) |
-SDA	18	Control Data (I2C)
+| SDA | 18 | Control Data (I2C) |
