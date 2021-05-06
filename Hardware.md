@@ -4,16 +4,16 @@
 
 **Display: ILI9341**
 https://www.pjrc.com/store/display_ili9341_touch.html
-| PIN        | STANDARD           |  NOTIZ|
+| PIN        | #           |  Note|
 | ------------- |:-------------:| -----:|
-| VCC      | VIN |  Leistung: 3.6 - 5.5 V|
+| VCC      | VIN |  Power: 3.6 - 5.5 V|
 | GND     | GND      |    |
 | GND     | CS      |    |
-| RESET | +3.3V     |      Alternative Pins: 9, 15, 20, 21|
+| RESET | +3.3V     |      Alternative: 9, 15, 20, 21|
 | D/C | 9      |     |
-| SDI (MOSI) | 11      |      Alternative Pins: 10, 15, 20, 21|
+| SDI (MOSI) | 11      |      Alternative: 10, 15, 20, 21|
 | SCK  | 13 (SCK)      |      |
-| LED  | VIN      |     Widerstand: 100 Ω|
+| LED  | VIN      |     Resistor: 100 Ω|
 | T_CLK | 13 (SCK)      |     |
 | T_CS | 8      |     |
 | T_DIN | 11 (DOUT)      |     |
@@ -22,7 +22,7 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 
 **Audio Shield**
 https://www.pjrc.com/store/teensy3_audio.html
-| Pin | # | Funktion |
+| Pin | # | Function |
 |-----|---|----------|
 | MCLK | 23 | Audio Master Clock, 11.29 MHz |
 | BCLK | 21 | Audio Bit Clock, 1.41 or 2.82 MHz |
