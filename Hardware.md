@@ -12,6 +12,7 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 | RESET | +3.3V     |    N/A |  Alternative Pins: 9, 15, 20, 21|
 | D/C | 9      |    N/A |  |
 | SDI (MOSI) | 11      |    N/A |  Alternative Pins: 10, 15, 20, 21|
+| SCK  | 13 (SCK)      |    N/A |  |
 | LED  | VIN      |    VIN |  Widerstand: 100 Ω|
 | T_CLK | 13 (SCK)      |    N/A |  |
 | T_CS | 8      |    N/A |  |
