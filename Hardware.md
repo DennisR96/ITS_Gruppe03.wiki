@@ -6,7 +6,7 @@
 https://www.pjrc.com/store/display_ili9341_touch.html
 | PIN        | STANDARD           |  NOTIZ|
 | ------------- |:-------------:| -----:|
-| VCC      | VIN |  3.6 - 5.5 V|
+| VCC      | VIN |  Leistung: 3.6 - 5.5 V|
 | GND     | GND      |    |
 | GND     | CS      |    |
 | RESET | +3.3V     |      Alternative Pins: 9, 15, 20, 21|
