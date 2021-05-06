@@ -4,11 +4,11 @@
 
 **Display: ILI9341**
 https://www.pjrc.com/store/display_ili9341_touch.html
-| PIN        | STANDARD           | USED  | NOTE|
+| PIN        | STANDARD           | BENUTZT  | NOTIZ|
 | ------------- |:-------------:| -----:| -----:|
-| VCC      | VIN | VIN | 2|
-| GND     | GND      |   N/A|  2|
-| RESET | +3.3V     |    N/A |  2|
+| VCC      | VIN | VIN | 3.6 - 5.5 V|
+| GND     | GND      |   N/A|  |
+| RESET | +3.3V     |    N/A |  AP: 9, 15, 20, 21|
 | D/C | 9      |    N/A |  2|
 | SDI (MOSI) | 11      |    N/A |  2|
 | LED  | VIN      |    VIN |  100 Ω|
