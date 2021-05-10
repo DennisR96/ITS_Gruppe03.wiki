@@ -8,7 +8,7 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 | ------------- |:-------------:| -----:|
 | VCC      | VIN |  Power: 3.6 - 5.5 V|
 | GND     | GND      |    |
-| GND     | CS      |    |
+| CS     | 10      |    |
 | RESET | +3.3V     |      Alternative: 9, 15, 20, 21|
 | D/C | 9      |     |
 | SDI (MOSI) | 11      |      Alternative: 10, 15, 20, 21|
