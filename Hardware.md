@@ -12,6 +12,7 @@ https://www.pjrc.com/store/display_ili9341_touch.html
 | RESET | +3.3V     |      Alternative: 9, 15, 20, 21|
 | D/C | 9      |     |
 | SDI (MOSI) | 11      |      Alternative: 10, 15, 20, 21|
+|SDO (MISO) | 12 (DIN) | 12 |
 | SCK  | 13 (SCK)      |      |
 | LED  | VIN      |     Resistor: 100 Ω|
 | T_CLK | 13 (SCK)      |     |
