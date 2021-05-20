@@ -1,6 +1,5 @@
 **Filter**
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1268365c-ecec-4cfb-8abe-82fb07290762/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1268365c-ecec-4cfb-8abe-82fb07290762/Untitled.png)
-
-Blockschaltbild: Allpass Filter
+AllPass
+![](https://quicklatex.com/cache3/13/ql_87d428bf6cc981900d4bb14869e6c913_l3.png)
 
 **Reverb**
